@@ -257,7 +257,7 @@ class LPS35HW:
     @pressure_threshold.setter
     def pressure_threshold(self, value: float) -> None:
         """The high value threshold"""
-        self._pressure_threshold = value * 16
+        self._pressure_threshold = round(value * 16)
 
     @property
     def high_threshold_enabled(self) -> bool:
